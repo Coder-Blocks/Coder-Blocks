@@ -1,11 +1,11 @@
 # TIC Daily Idea Reactor
 
-**Date:** 2026-11-28
+**Date:** 2026-11-29
 
-**Concept:** SPARK CREATOR FLOW
+**Concept:** PULSE EDUCATION STUDIO
 
-- Domain: CREATOR TOOLS
-- Mechanism: VOICE-TO-WORKFLOW ENGINE
-- Constraint: RUNS ON LOW-END DEVICES
+- Domain: EDUCATION
+- Mechanism: VISUAL DECISION MAP
+- Constraint: ONE-HAND OPERATION
 
-**Challenge:** Help creators repurpose one idea into multiple useful formats — while the product runs on low-end devices.
+**Challenge:** Help teachers turn lessons into active student practice — while the product one-hand operation.
