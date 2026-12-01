@@ -1,11 +1,11 @@
 # TIC Daily Idea Reactor
 
-**Date:** 2026-11-30
+**Date:** 2026-12-01
 
-**Concept:** SPARK CREATOR LAYER
+**Concept:** FIELD-SYNC CREATOR LAYER
 
 - Domain: CREATOR TOOLS
 - Mechanism: VOICE-TO-WORKFLOW ENGINE
-- Constraint: WORKS DURING POOR INTERNET
+- Constraint: MULTILINGUAL FIRST
 
-**Challenge:** Help creators repurpose one idea into multiple useful formats — while the product works during poor internet.
+**Challenge:** Help creators repurpose one idea into multiple useful formats — while the product multilingual first.
