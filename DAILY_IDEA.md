@@ -1,11 +1,11 @@
 # TIC Daily Idea Reactor
 
-**Date:** 2026-12-01
+**Date:** 2026-12-03
 
-**Concept:** FIELD-SYNC CREATOR LAYER
+**Concept:** NANO HOME LOOP
 
-- Domain: CREATOR TOOLS
-- Mechanism: VOICE-TO-WORKFLOW ENGINE
-- Constraint: MULTILINGUAL FIRST
+- Domain: HOME DESIGN
+- Mechanism: LOCAL AI ASSISTANT
+- Constraint: ONE-HAND OPERATION
 
-**Challenge:** Help creators repurpose one idea into multiple useful formats — while the product multilingual first.
+**Challenge:** Help families explore space decisions before construction — while the product one-hand operation.
