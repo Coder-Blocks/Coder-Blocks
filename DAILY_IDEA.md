@@ -1,11 +1,11 @@
 # TIC Daily Idea Reactor
 
-**Date:** 2026-12-03
+**Date:** 2026-12-04
 
-**Concept:** NANO HOME LOOP
+**Concept:** BRIDGE CREATOR ENGINE
 
-- Domain: HOME DESIGN
-- Mechanism: LOCAL AI ASSISTANT
-- Constraint: ONE-HAND OPERATION
+- Domain: CREATOR TOOLS
+- Mechanism: CAMERA-TO-ACTION WORKFLOW
+- Constraint: LOCAL DATA BY DEFAULT
 
-**Challenge:** Help families explore space decisions before construction — while the product one-hand operation.
+**Challenge:** Help creators repurpose one idea into multiple useful formats — while the product local data by default.
