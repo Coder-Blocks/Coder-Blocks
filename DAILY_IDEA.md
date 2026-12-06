@@ -1,11 +1,11 @@
 # TIC Daily Idea Reactor
 
-**Date:** 2026-12-05
+**Date:** 2026-12-06
 
-**Concept:** BRIDGE HOME FLOW
+**Concept:** MOTION SAFETY FLOW
 
-- Domain: HOME DESIGN
-- Mechanism: VOICE-TO-WORKFLOW ENGINE
-- Constraint: USABLE IN UNDER 60 SECONDS
+- Domain: SAFETY OPERATIONS
+- Mechanism: MICRO-AUTOMATION LAYER
+- Constraint: WORKS DURING POOR INTERNET
 
-**Challenge:** Help families explore space decisions before construction — while the product usable in under 60 seconds.
+**Challenge:** Help teams capture field observations before they are forgotten — while the product works during poor internet.
