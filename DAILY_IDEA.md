@@ -1,11 +1,11 @@
 # TIC Daily Idea Reactor
 
-**Date:** 2026-12-06
+**Date:** 2026-12-07
 
-**Concept:** MOTION SAFETY FLOW
+**Concept:** LENS EDUCATION COPILOT
 
-- Domain: SAFETY OPERATIONS
-- Mechanism: MICRO-AUTOMATION LAYER
-- Constraint: WORKS DURING POOR INTERNET
+- Domain: EDUCATION
+- Mechanism: ZERO-FORM INTERFACE
+- Constraint: USABLE IN UNDER 60 SECONDS
 
-**Challenge:** Help teams capture field observations before they are forgotten — while the product works during poor internet.
+**Challenge:** Help teachers turn lessons into active student practice — while the product usable in under 60 seconds.
