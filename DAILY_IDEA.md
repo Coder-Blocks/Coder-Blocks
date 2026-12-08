@@ -1,11 +1,11 @@
 # TIC Daily Idea Reactor
 
-**Date:** 2026-12-07
+**Date:** 2026-12-08
 
-**Concept:** LENS EDUCATION COPILOT
+**Concept:** NANO RURAL FLOW
 
-- Domain: EDUCATION
+- Domain: RURAL COMMERCE
 - Mechanism: ZERO-FORM INTERFACE
 - Constraint: USABLE IN UNDER 60 SECONDS
 
-**Challenge:** Help teachers turn lessons into active student practice — while the product usable in under 60 seconds.
+**Challenge:** Help local sellers capture orders, stock and follow-ups — while the product usable in under 60 seconds.
