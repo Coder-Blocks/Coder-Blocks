@@ -1,11 +1,11 @@
 # TIC Daily Idea Reactor
 
-**Date:** 2026-12-09
+**Date:** 2026-12-10
 
-**Concept:** BRIDGE SAFETY STUDIO
+**Concept:** PULSE LOCAL LOOP
 
-- Domain: SAFETY OPERATIONS
+- Domain: LOCAL SERVICES
 - Mechanism: CAMERA-TO-ACTION WORKFLOW
-- Constraint: RUNS ON LOW-END DEVICES
+- Constraint: MULTILINGUAL FIRST
 
-**Challenge:** Help teams capture field observations before they are forgotten — while the product runs on low-end devices.
+**Challenge:** Help small service teams manage customers and repeat work — while the product multilingual first.
