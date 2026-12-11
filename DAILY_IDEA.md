@@ -1,11 +1,11 @@
 # TIC Daily Idea Reactor
 
-**Date:** 2026-12-10
+**Date:** 2026-12-11
 
-**Concept:** PULSE LOCAL LOOP
+**Concept:** SPARK HOME COPILOT
 
-- Domain: LOCAL SERVICES
-- Mechanism: CAMERA-TO-ACTION WORKFLOW
+- Domain: HOME DESIGN
+- Mechanism: OFFLINE-FIRST COPILOT
 - Constraint: MULTILINGUAL FIRST
 
-**Challenge:** Help small service teams manage customers and repeat work — while the product multilingual first.
+**Challenge:** Help families explore space decisions before construction — while the product multilingual first.
