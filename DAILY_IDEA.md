@@ -1,11 +1,11 @@
 # TIC Daily Idea Reactor
 
-**Date:** 2026-12-11
+**Date:** 2026-12-12
 
-**Concept:** SPARK HOME COPILOT
+**Concept:** FIELD-SYNC EDUCATION FLOW
 
-- Domain: HOME DESIGN
-- Mechanism: OFFLINE-FIRST COPILOT
-- Constraint: MULTILINGUAL FIRST
+- Domain: EDUCATION
+- Mechanism: LOCAL AI ASSISTANT
+- Constraint: NO PAID API REQUIRED
 
-**Challenge:** Help families explore space decisions before construction — while the product multilingual first.
+**Challenge:** Help teachers turn lessons into active student practice — while the product no paid api required.
