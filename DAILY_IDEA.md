@@ -1,11 +1,11 @@
 # TIC Daily Idea Reactor
 
-**Date:** 2026-12-12
+**Date:** 2026-12-13
 
-**Concept:** FIELD-SYNC EDUCATION FLOW
+**Concept:** LENS HEALTH COPILOT
 
-- Domain: EDUCATION
+- Domain: HEALTH WORKFLOWS
 - Mechanism: LOCAL AI ASSISTANT
-- Constraint: NO PAID API REQUIRED
+- Constraint: RUNS ON LOW-END DEVICES
 
-**Challenge:** Help teachers turn lessons into active student practice — while the product no paid api required.
+**Challenge:** Help small clinics reduce repetitive coordination work — while the product runs on low-end devices.
