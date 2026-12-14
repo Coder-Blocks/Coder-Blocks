@@ -1,11 +1,11 @@
 # TIC Daily Idea Reactor
 
-**Date:** 2026-12-13
+**Date:** 2026-12-14
 
-**Concept:** LENS HEALTH COPILOT
+**Concept:** LENS EDUCATION STUDIO
 
-- Domain: HEALTH WORKFLOWS
+- Domain: EDUCATION
 - Mechanism: LOCAL AI ASSISTANT
-- Constraint: RUNS ON LOW-END DEVICES
+- Constraint: NO PAID API REQUIRED
 
-**Challenge:** Help small clinics reduce repetitive coordination work — while the product runs on low-end devices.
+**Challenge:** Help teachers turn lessons into active student practice — while the product no paid api required.
