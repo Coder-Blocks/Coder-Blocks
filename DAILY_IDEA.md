@@ -1,11 +1,11 @@
 # TIC Daily Idea Reactor
 
-**Date:** 2026-12-14
+**Date:** 2026-12-15
 
-**Concept:** LENS EDUCATION STUDIO
+**Concept:** SPARK CREATOR COPILOT
 
-- Domain: EDUCATION
-- Mechanism: LOCAL AI ASSISTANT
-- Constraint: NO PAID API REQUIRED
+- Domain: CREATOR TOOLS
+- Mechanism: MICRO-AUTOMATION LAYER
+- Constraint: LOCAL DATA BY DEFAULT
 
-**Challenge:** Help teachers turn lessons into active student practice — while the product no paid api required.
+**Challenge:** Help creators repurpose one idea into multiple useful formats — while the product local data by default.
