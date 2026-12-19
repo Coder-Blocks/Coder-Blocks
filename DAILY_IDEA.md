@@ -1,11 +1,11 @@
 # TIC Daily Idea Reactor
 
-**Date:** 2026-12-18
+**Date:** 2026-12-19
 
-**Concept:** PULSE SAFETY STUDIO
+**Concept:** MOTION SAFETY STUDIO
 
 - Domain: SAFETY OPERATIONS
-- Mechanism: OFFLINE-FIRST COPILOT
-- Constraint: WORKS WITH ZERO LOGIN
+- Mechanism: MICRO-AUTOMATION LAYER
+- Constraint: LOCAL DATA BY DEFAULT
 
-**Challenge:** Help teams capture field observations before they are forgotten — while the product works with zero login.
+**Challenge:** Help teams capture field observations before they are forgotten — while the product local data by default.
