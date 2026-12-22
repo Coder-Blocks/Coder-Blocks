@@ -1,11 +1,11 @@
 # TIC Daily Idea Reactor
 
-**Date:** 2026-12-21
+**Date:** 2026-12-22
 
-**Concept:** LOCAL ACCESSIBILITY ENGINE
+**Concept:** SPARK SAFETY FLOW
 
-- Domain: ACCESSIBILITY
-- Mechanism: VISUAL DECISION MAP
-- Constraint: NO PAID API REQUIRED
+- Domain: SAFETY OPERATIONS
+- Mechanism: VOICE-TO-WORKFLOW ENGINE
+- Constraint: WORKS WITH ZERO LOGIN
 
-**Challenge:** Help people complete digital tasks with less typing and complexity — while the product no paid api required.
+**Challenge:** Help teams capture field observations before they are forgotten — while the product works with zero login.
