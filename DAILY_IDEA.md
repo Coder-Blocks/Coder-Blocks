@@ -1,11 +1,11 @@
 # TIC Daily Idea Reactor
 
-**Date:** 2026-12-22
+**Date:** 2026-12-23
 
-**Concept:** SPARK SAFETY FLOW
+**Concept:** SPARK SAFETY OS
 
 - Domain: SAFETY OPERATIONS
 - Mechanism: VOICE-TO-WORKFLOW ENGINE
-- Constraint: WORKS WITH ZERO LOGIN
+- Constraint: USABLE IN UNDER 60 SECONDS
 
-**Challenge:** Help teams capture field observations before they are forgotten — while the product works with zero login.
+**Challenge:** Help teams capture field observations before they are forgotten — while the product usable in under 60 seconds.
