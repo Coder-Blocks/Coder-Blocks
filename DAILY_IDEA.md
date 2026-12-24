@@ -1,11 +1,11 @@
 # TIC Daily Idea Reactor
 
-**Date:** 2026-12-23
+**Date:** 2026-12-24
 
-**Concept:** SPARK SAFETY OS
+**Concept:** LENS HOME OS
 
-- Domain: SAFETY OPERATIONS
-- Mechanism: VOICE-TO-WORKFLOW ENGINE
-- Constraint: USABLE IN UNDER 60 SECONDS
+- Domain: HOME DESIGN
+- Mechanism: CAMERA-TO-ACTION WORKFLOW
+- Constraint: MULTILINGUAL FIRST
 
-**Challenge:** Help teams capture field observations before they are forgotten — while the product usable in under 60 seconds.
+**Challenge:** Help families explore space decisions before construction — while the product multilingual first.
