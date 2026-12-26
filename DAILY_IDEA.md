@@ -1,11 +1,11 @@
 # TIC Daily Idea Reactor
 
-**Date:** 2026-12-25
+**Date:** 2026-12-26
 
-**Concept:** FIELD-SYNC CREATOR STUDIO
+**Concept:** LOCAL EDUCATION GRID
 
-- Domain: CREATOR TOOLS
-- Mechanism: CAMERA-TO-ACTION WORKFLOW
+- Domain: EDUCATION
+- Mechanism: ZERO-FORM INTERFACE
 - Constraint: WORKS WITH ZERO LOGIN
 
-**Challenge:** Help creators repurpose one idea into multiple useful formats — while the product works with zero login.
+**Challenge:** Help teachers turn lessons into active student practice — while the product works with zero login.
