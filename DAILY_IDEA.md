@@ -1,11 +1,11 @@
 # TIC Daily Idea Reactor
 
-**Date:** 2026-12-26
+**Date:** 2026-12-27
 
-**Concept:** LOCAL EDUCATION GRID
+**Concept:** SPARK LOCAL ENGINE
 
-- Domain: EDUCATION
+- Domain: LOCAL SERVICES
 - Mechanism: ZERO-FORM INTERFACE
-- Constraint: WORKS WITH ZERO LOGIN
+- Constraint: MULTILINGUAL FIRST
 
-**Challenge:** Help teachers turn lessons into active student practice — while the product works with zero login.
+**Challenge:** Help small service teams manage customers and repeat work — while the product multilingual first.
