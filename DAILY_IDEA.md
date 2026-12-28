@@ -1,11 +1,11 @@
 # TIC Daily Idea Reactor
 
-**Date:** 2026-12-27
+**Date:** 2026-12-28
 
-**Concept:** SPARK LOCAL ENGINE
+**Concept:** BRIDGE RURAL FLOW
 
-- Domain: LOCAL SERVICES
-- Mechanism: ZERO-FORM INTERFACE
-- Constraint: MULTILINGUAL FIRST
+- Domain: RURAL COMMERCE
+- Mechanism: OFFLINE-FIRST COPILOT
+- Constraint: LOCAL DATA BY DEFAULT
 
-**Challenge:** Help small service teams manage customers and repeat work — while the product multilingual first.
+**Challenge:** Help local sellers capture orders, stock and follow-ups — while the product local data by default.
