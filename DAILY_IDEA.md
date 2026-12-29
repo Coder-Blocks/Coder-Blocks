@@ -1,11 +1,11 @@
 # TIC Daily Idea Reactor
 
-**Date:** 2026-12-28
+**Date:** 2026-12-29
 
-**Concept:** BRIDGE RURAL FLOW
+**Concept:** PULSE RURAL COPILOT
 
 - Domain: RURAL COMMERCE
-- Mechanism: OFFLINE-FIRST COPILOT
-- Constraint: LOCAL DATA BY DEFAULT
+- Mechanism: VOICE-TO-WORKFLOW ENGINE
+- Constraint: WORKS WITH ZERO LOGIN
 
-**Challenge:** Help local sellers capture orders, stock and follow-ups — while the product local data by default.
+**Challenge:** Help local sellers capture orders, stock and follow-ups — while the product works with zero login.
