@@ -1,11 +1,11 @@
 # TIC Daily Idea Reactor
 
-**Date:** 2026-12-29
+**Date:** 2026-12-30
 
-**Concept:** PULSE RURAL COPILOT
+**Concept:** NANO EDUCATION STUDIO
 
-- Domain: RURAL COMMERCE
-- Mechanism: VOICE-TO-WORKFLOW ENGINE
-- Constraint: WORKS WITH ZERO LOGIN
+- Domain: EDUCATION
+- Mechanism: MICRO-AUTOMATION LAYER
+- Constraint: RUNS ON LOW-END DEVICES
 
-**Challenge:** Help local sellers capture orders, stock and follow-ups — while the product works with zero login.
+**Challenge:** Help teachers turn lessons into active student practice — while the product runs on low-end devices.
