@@ -1,11 +1,11 @@
 # TIC Daily Idea Reactor
 
-**Date:** 2026-12-30
+**Date:** 2026-12-31
 
-**Concept:** NANO EDUCATION STUDIO
+**Concept:** LENS HEALTH FLOW
 
-- Domain: EDUCATION
-- Mechanism: MICRO-AUTOMATION LAYER
-- Constraint: RUNS ON LOW-END DEVICES
+- Domain: HEALTH WORKFLOWS
+- Mechanism: VISUAL DECISION MAP
+- Constraint: USABLE IN UNDER 60 SECONDS
 
-**Challenge:** Help teachers turn lessons into active student practice — while the product runs on low-end devices.
+**Challenge:** Help small clinics reduce repetitive coordination work — while the product usable in under 60 seconds.
