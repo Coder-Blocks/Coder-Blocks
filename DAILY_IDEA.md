@@ -1,11 +1,11 @@
 # TIC Daily Idea Reactor
 
-**Date:** 2026-12-31
+**Date:** 2027-01-01
 
-**Concept:** LENS HEALTH FLOW
+**Concept:** MOTION HEALTH OS
 
 - Domain: HEALTH WORKFLOWS
-- Mechanism: VISUAL DECISION MAP
-- Constraint: USABLE IN UNDER 60 SECONDS
+- Mechanism: ADAPTIVE CHECKLIST SYSTEM
+- Constraint: LOCAL DATA BY DEFAULT
 
-**Challenge:** Help small clinics reduce repetitive coordination work — while the product usable in under 60 seconds.
+**Challenge:** Help small clinics reduce repetitive coordination work — while the product local data by default.
